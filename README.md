@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ANIMATED HEADER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Gautam369&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Builder%20%7C%20Creator&descAlignY=58&descSize=20&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Sakshi82&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Builder%20%7C%20Creator&descAlignY=58&descSize=20&animation=fadeIn" />
 
 </div>
 
@@ -10,7 +10,7 @@
 
 <br/>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Gautam+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%9A%80;Building+real+products%2C+not+just+code+%F0%9F%94%A5;LPU+%7C+Punjab+%7C+India+%F0%9F%87%AE%F0%9F%87%B3)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Sakshi+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%9A%80;Building+real+products%2C+not+just+code+%F0%9F%94%A5;LPU+%7C+Punjab+%7C+India+%F0%9F%87%AE%F0%9F%87%B3)
 
 <br/>
 
@@ -26,12 +26,12 @@
 ### 🧠 About Me
 
 ```typescript
-const gautam = {
-  name: "Gautam",
-  alias: "Gautam369",
+const Sakshi = {
+  name: "Sakshi",
+  alias: "Sakshi82",
   location: "Punjab, India 🇮🇳",
   university: "LPU",
-  role: "Full Stack Developer",
+  role: "Data Science | ML",
   
   currentProject: "Stayzen79 🏠",
   projectDesc: "Student Living Ecosystem Platform",
@@ -46,7 +46,7 @@ const gautam = {
 </td>
 <td width="45%" align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Gautam369-web&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=ffffff&border_radius=15" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Sakshi82-web&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=ffffff&border_radius=15" width="100%"/>
 
 </td>
 </tr>
@@ -105,30 +105,7 @@ const gautam = {
 
 <div align="center">
 
-### 🏠 Stayzen79 — Student Living Ecosystem
 
-**The all-in-one platform for college students in India**
-
-</div>
-
-> Stayzen79 solves the fragmented student housing problem in India — one platform for PG accommodation, food, transport, and daily essentials. Targeting college students in Punjab with plans for a city-by-city national rollout.
-
-| Layer | Tech |
-|-------|------|
-| 🎨 Frontend | Next.js 14 App Router + Tailwind CSS |
-| 🔐 Auth | NextAuth (Google + Credentials) |
-| 🗄️ Database | MongoDB + Mongoose (6 collections) |
-| 💳 Payments | Razorpay + UPI |
-| 📍 Maps | Google Maps API |
-| 📲 Notifications | Firebase FCM + SendGrid |
-
-**`PG Listings`** · **`Verified Badges`** · **`UPI Payments`** · **`Real-time Alerts`** · **`Admin Panel`**
-
-</td>
-</tr>
-</table>
-
----
 
 <!-- STATS ROW -->
 <div align="center">
