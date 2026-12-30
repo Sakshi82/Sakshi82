@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 284" width="880" height="284" role="img" aria-label="Activity Pulse — Recent Milestones for Sakshi82">
+  <defs>
+    <linearGradient id="spulse-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="284" rx="12" fill="#0b1120"/>
+  <rect x="8" y="8" width="864" height="268" rx="8" fill="none" stroke="#2dd4bf" stroke-width="0.9" stroke-opacity="0.38"/>
+  <text x="40" y="44" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#5eead4">Activity Pulse · Milestone Log</text>
+  <text x="840" y="44" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.8" fill="#94a3b8">@SAKSHI82 · IST (ASIA/KOLKATA)</text>
+  <line x1="40" y1="58" x2="840" y2="58" stroke="url(#spulse-line)" stroke-width="0.9"/>
+  <line x1="150" y1="84" x2="150" y2="232" stroke="#1e293b" stroke-width="1.2"/>
+
+  <text x="132" y="94" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#2dd4bf">Sep 2026</text>
+  <circle cx="150" cy="90" r="4" fill="#7dd3fc"/>
+  <text x="172" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#f1f5f9">Completed <tspan fill="#5eead4">CODE FLUX 2026</tspan> Seminar (Sheriyans Coding School)</text>
+
+  <text x="132" y="128" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#2dd4bf">Jul 2026</text>
+  <circle cx="150" cy="124" r="4" fill="#2dd4bf"/>
+  <text x="172" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#f1f5f9">Achieved <tspan fill="#5eead4">O Grade (90%+)</tspan> in LPU DSA Placement Bootcamp</text>
+
+  <text x="132" y="162" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#94a3b8">Jul 2026</text>
+  <circle cx="150" cy="158" r="3.5" fill="#0d9488"/>
+  <text x="172" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#cbd5e1">Built <tspan fill="#5eead4">SCMS Route Planner</tspan> &amp; completed DBMS Part 1 (Infosys)</text>
+
+  <text x="132" y="196" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#94a3b8">Jun 2026</text>
+  <circle cx="150" cy="192" r="3.5" fill="#2dd4bf"/>
+  <text x="172" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#cbd5e1">Shipped <tspan fill="#5eead4">AQI Analysis Tool</tspan> — 3,255 rows · R² = 0.847, RMSE = 14.4</text>
+
+  <text x="132" y="230" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#94a3b8">May 2026</text>
+  <circle cx="150" cy="226" r="3.5" fill="#38bdf8"/>
+  <text x="172" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#cbd5e1">Earned <tspan fill="#5eead4">Oracle Certified Foundations</tspan> &amp; built Space Dashboard</text>
+
+  <text x="440" y="258" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.2" fill="#64748b">Starter snapshot · Add METRICS_TOKEN secret to upgrade daily via lowlighter/metrics</text>
+</svg>

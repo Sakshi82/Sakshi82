@@ -1,169 +1,154 @@
 <div align="center">
-
-<!-- ANIMATED HEADER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Sakshi82&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Builder%20%7C%20Creator&descAlignY=58&descSize=20&animation=fadeIn" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" alt="Sakshi — Data Science, Analytics, Power BI &amp; Machine Learning" width="100%" />
+  </picture>
 </div>
-
-<!-- GLASSMORPHISM INTRO CARD using HTML badges -->
-<div align="center">
 
 <br/>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Sakshi+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%9A%80;Building+real+products%2C+not+just+code+%F0%9F%94%A5;LPU+%7C+Punjab+%7C+India+%F0%9F%87%AE%F0%9F%87%B3)
+<div align="center">
+  <a href="https://github.com/Sakshi82">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=2DD4BF&center=true&vCenter=true&width=760&height=34&lines=Turning+raw+data+into+measurable+decisions+%26+visual+stories.;Data+Science+%7C+Linear+Regression+%C2%B7+Power+BI+%C2%B7+Power+Query.;AQI+Analysis%3A+3%2C255+CPCB+records+%C2%B7+R%C2%B2+%3D+0.847+%C2%B7+RMSE+%3D+14.4.;B.Tech+CSE+at+LPU+%7C+DSA+Bootcamp+O+Grade+(90%25%2B).;Oracle+Certified+Foundations+Associate+%7C+Amritsar%2C+Punjab." alt="Typing SVG" />
+  </a>
 
-<br/>
-
+  <p align="center">
+    <a href="https://www.linkedin.com/in/sakshi2028/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/linkedin-light.svg" /><img src="./assets/pills/linkedin-dark.svg" alt="LinkedIn" height="30" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Sakshi82?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/github-light.svg" /><img src="./assets/pills/github-dark.svg" alt="GitHub" height="30" /></picture></a>&nbsp;&nbsp;<a href="#04--featured-data--engineering-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/projects-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/projects-light.svg" /><img src="./assets/pills/projects-dark.svg" alt="Projects" height="30" /></picture></a>&nbsp;&nbsp;<a href="#06--training-certifications--recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/credentials-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/credentials-light.svg" /><img src="./assets/pills/credentials-dark.svg" alt="Credentials" height="30" /></picture></a>
+  </p>
+  <p align="center">
+    <sub>B.TECH CSE · LPU, PUNJAB, IN &nbsp;&nbsp;|&nbsp;&nbsp; ORACLE CERTIFIED &nbsp;&nbsp;|&nbsp;&nbsp; DSA O GRADE (90%+) &nbsp;&nbsp;|&nbsp;&nbsp; AMRITSAR, PUNJAB</sub>
+  </p>
 </div>
 
----
+<p align="center">
+  <img src="./assets/divider-teal.svg" width="100%" alt="" />
+</p>
 
-<!-- ABOUT ME -->
-<table align="center" border="0">
-<tr>
-<td width="55%">
+### `01` — 3D Contribution Towers
 
-### 🧠 About Me
+> *Midnight Observatory isometric calendar updated daily — height reflects real coding intensity.*
 
-```typescript
-const Sakshi = {
-  name: "Sakshi",
-  alias: "Sakshi82",
-  location: "Punjab, India 🇮🇳",
-  university: "LPU",
-  role: "Data Science | ML",
-  
-  currentProject: "Stayzen79 🏠",
-  projectDesc: "Student Living Ecosystem Platform",
-  
-  stack: ["Next.js", "MongoDB", "Tailwind"],
-  passion: "Building products that solve real problems",
-  
-  status: "Always building something 🔨"
-};
-```
-
-</td>
-<td width="45%" align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Sakshi82-web&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=ffffff&border_radius=15" width="100%"/>
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- TECH STACK - GLASSMORPHISM STYLE -->
 <div align="center">
-
-### ⚡ Tech Arsenal
-
-**Frontend**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Backend & Database**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-**Auth & Integrations**
-
-![NextAuth](https://img.shields.io/badge/NextAuth-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge&logo=razorpay&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=for-the-badge&logo=google-maps&logoColor=white)
-
-**Tools & Workflow**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-dark-teal.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-light-teal.svg" />
+    <img alt="3D Contribution Towers" src="./profile-3d-contrib/profile-dark-teal.svg" width="100%" />
+  </picture>
 </div>
 
----
+<p align="center">
+  <img src="./assets/divider-teal.svg" width="100%" alt="" />
+</p>
 
-<!-- FEATURED PROJECT -->
+### `02` — Contribution Arcade · Snake &amp; Pac-Man
+
+> *Every dot and pellet below is a real commit — regenerated daily in a single unified workflow.*
+
 <div align="center">
-
-### 🚀 Featured Project
-
+  <sub><strong>AURORA SNAKE</strong> · <code>Platane/snk</code></sub>
+  <br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sakshi82/Sakshi82/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sakshi82/Sakshi82/output/snake.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Sakshi82/Sakshi82/output/snake-dark.svg" width="100%" />
+  </picture>
+  <br/><br/>
+  <sub><strong>PAC-MAN GRID</strong> · <code>abozanona/pacman-contribution-graph</code></sub>
+  <br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sakshi82/Sakshi82/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sakshi82/Sakshi82/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/Sakshi82/Sakshi82/output/pacman-contribution-graph-dark.svg" width="100%" />
+  </picture>
 </div>
 
-<table align="center" border="0" width="85%">
-<tr>
-<td>
+<p align="center">
+  <img src="./assets/divider-teal.svg" width="100%" alt="" />
+</p>
+
+### `03` — Activity Pulse &amp; Commit Graph
 
 <div align="center">
-
-
-
-<!-- STATS ROW -->
-<div align="center">
-
-### 📊 GitHub Analytics
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gautam369-web&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=ffffff&border_radius=15"/>
-
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Gautam369-web&theme=tokyonight&hide_border=true&background=0d1117&stroke=a78bfa&ring=a78bfa&fire=ff6b6b&currStreakLabel=ffffff&border_radius=15"/>
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sakshi82&bg_color=0b1120&color=94a3b8&line=2dd4bf&point=7dd3fc&area=true&area_color=2dd4bf&hide_border=true" alt="Sakshi82 Activity Graph" width="98%" />
+  <br/><br/>
+  <img src="./metrics.activity.svg" alt="Activity Pulse Metrics" width="98%" />
 </div>
 
----
+<p align="center">
+  <img src="./assets/divider-teal.svg" width="100%" alt="" />
+</p>
 
-<!-- ACTIVITY GRAPH -->
+### `04` — Featured Data &amp; Engineering Projects
+
+| Project | Highlights &amp; Measured Impact | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **AQI Analysis — Data Science Tool** *(Since Jun '26)* | Analyzed **3,255 real-time CPCB records** across **262 cities &amp; 30 states** in India; profiled 7 pollutants against WHO/NAAQS standards; Linear Regression (`80/20` split) achieved **`R² = 0.847`**, **`RMSE = 14.4`**. | `Python` `Linear Regression` `Data Analysis` | [Repo](https://github.com/Sakshi82/-AQI-Air-Quality-Index-Analysis) |
+| **Machine Failure Prediction** | Predictive maintenance pipeline comparing **five machine learning algorithms** to classify and predict industrial equipment failures. | `Python` `Machine Learning` | [Repo](https://github.com/Sakshi82/Machine-Failure-Prediction-Using-Five-Machine-Learning-Algorithms) |
+| **Global Space Exploration Dashboard** *(May '26)* | Interactive **Power BI** dashboard covering global space missions (`2000–2025`) across **10 countries** — cleaned in Power Query with KPI cards, charts &amp; map visuals; found collaborative missions outperform solo ones. | `Power BI` `Power Query` `BI` | [Repo](https://github.com/Sakshi82/Global-Space-Exploration-Dashboard-) |
+| **Smart City Management System — Route Planner** *(Jul '26)* | Interactive smart-city navigation interface featuring intersection search, shortest-distance and traffic-aware fastest routes, plus alternative path calculation. | `HTML` `CSS` `Route Planning` `Maps` | [Repo](https://github.com/Sakshi82/SCMS-Secure-City-Management-System-) |
+| **Secure Authentication Module for OS** *(Oct '25)* | Biometric face-recognition login module replacing passwords with encrypted template storage — pairing a **Java UI** with Computer Vision/ML verification and OS security principles. | `Python` `Java` `Computer Vision / ML` | [Repo](https://github.com/Sakshi82/Secure-Authentication-Module-for-Operating-System-) |
+| **Java LeetCode Journey** | Ongoing data structures &amp; algorithms practice repository in Java. | `Java` `DSA` | [Repo](https://github.com/Sakshi82/java-Leetcode-journey) |
+
+<p align="center">
+  <img src="./assets/divider-teal.svg" width="100%" alt="" />
+</p>
+
+### `05` — Tech Stack &amp; Analytics Toolkit
+
+| Category | Tools &amp; Skills |
+| :--- | :--- |
+| **Data, ML &amp; BI** | ![Python](https://img.shields.io/badge/Python-0b1120?style=flat-square&logo=python&logoColor=2dd4bf) ![Power BI](https://img.shields.io/badge/Power_BI-0b1120?style=flat-square&logo=powerbi&logoColor=facc15) ![Power Query](https://img.shields.io/badge/Power_Query-0b1120?style=flat-square&logo=microsoftexcel&logoColor=2dd4bf) ![Linear Regression](https://img.shields.io/badge/Linear_Regression-0b1120?style=flat-square&logo=scikitlearn&logoColor=38bdf8) ![Data Analysis](https://img.shields.io/badge/Data_Analysis-0b1120?style=flat-square&logo=pandas&logoColor=7dd3fc) ![Computer Vision](https://img.shields.io/badge/Computer_Vision-0b1120?style=flat-square&logo=opencv&logoColor=5eead4) |
+| **Languages** | ![Java](https://img.shields.io/badge/Java-0b1120?style=flat-square&logo=openjdk&logoColor=fb923c) ![Python](https://img.shields.io/badge/Python-0b1120?style=flat-square&logo=python&logoColor=2dd4bf) ![C](https://img.shields.io/badge/C-0b1120?style=flat-square&logo=c&logoColor=94a3b8) ![C++](https://img.shields.io/badge/C%2B%2B-0b1120?style=flat-square&logo=cplusplus&logoColor=38bdf8) ![JavaScript](https://img.shields.io/badge/JavaScript-0b1120?style=flat-square&logo=javascript&logoColor=facc15) ![HTML5](https://img.shields.io/badge/HTML5-0b1120?style=flat-square&logo=html5&logoColor=f472b6) ![CSS3](https://img.shields.io/badge/CSS3-0b1120?style=flat-square&logo=css3&logoColor=38bdf8) |
+| **Databases &amp; Workflow** | ![MySQL](https://img.shields.io/badge/MySQL-0b1120?style=flat-square&logo=mysql&logoColor=38bdf8) ![MongoDB](https://img.shields.io/badge/MongoDB-0b1120?style=flat-square&logo=mongodb&logoColor=2dd4bf) ![Git](https://img.shields.io/badge/Git-0b1120?style=flat-square&logo=git&logoColor=fb923c) ![GitHub](https://img.shields.io/badge/GitHub-0b1120?style=flat-square&logo=github&logoColor=f1f5f9) |
+
 <div align="center">
-
-[![Gautam's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Gautam369-web&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=a78bfa&line=a78bfa&point=ffffff)](https://github.com/Gautam369-web)
-
+  <br/>
+  <img src="https://skillicons.dev/icons?i=py,java,c,cpp,js,html,css,mysql,mongodb,git,github,vscode&perline=12" alt="Tech Stack Icons" />
 </div>
 
----
+<p align="center">
+  <img src="./assets/divider-teal.svg" width="100%" alt="" />
+</p>
 
-<!-- PHILOSOPHY / QUOTE -->
+### `06` — Training, Certifications &amp; Recognition
+
+| Credential / Program | Organization | Date | Highlight |
+| :--- | :--- | :--- | :--- |
+| **DSA Placement Bootcamp** | LPU · Centre for Professional Enhancement | Jul '26 | **O Grade (90%+)** · Cert. `489853` |
+| **Oracle Certified Foundations Associate** | Oracle University | May '26 | Verified Cloud &amp; CS Foundations |
+| **Database Management System — Part 1** | Infosys Springboard | Jul '26 | Relational DB &amp; SQL Core |
+| **CyberSmart Awareness CSR Internship** | WNS Cares Foundation | Aug '25 | **Excellent** Performance Rating |
+| **CODE FLUX 2026 Seminar Sessions** | Sheriyans Coding School | Sep '26 | Engineering &amp; Industry Seminar |
+| **Basic Python · Effective Communication** | Skillera | Jan '25 / Oct '24 | Core Foundations |
+
+<p align="center">
+  <img src="./assets/divider-teal.svg" width="100%" alt="" />
+</p>
+
+### `07` — GitHub Telemetry &amp; Streak
+
 <div align="center">
-
-### 💬 Dev Philosophy
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="80%"/>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg" />
+    <img src="./assets/github-stats.svg" alt="Sakshi82 Analytics Telemetry" width="96%" />
+  </picture>
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com/?user=Sakshi82&hide_border=true&background=0B1120&ring=2DD4BF&fire=7DD3FC&currStreakLabel=2DD4BF&sideLabels=94A3B8&currStreakNum=F1F5F9&sideNums=F1F5F9&dates=64748B" alt="GitHub Streak" width="66%" />
 </div>
 
-> *"Don't just write code — build products that solve real problems."*
-
----
-
-<!-- CONNECT -->
-<div align="center">
-
-### 🌐 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gautam-kushwaha-75b909321)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/GautaMichael)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mmichael369)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto: gautam369@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://gkkdevx.vercel.app)
-
-<br/>
-
-![Visitor Count](https://komarev.com/ghpvc/?username=Gautam369-web&color=a78bfa&style=for-the-badge&label=PROFILE+VIEWS)
-
-</div>
-
----
-
-<!-- FOOTER WAVE -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=fadeIn"/>
+<p align="center">
+  <img src="./assets/divider-teal.svg" width="100%" alt="" />
+</p>
 
 <div align="center">
-<sub>⚡ Crafted with passion from Punjab, India 🇮🇳 | Always shipping 🚀</sub>
+  <sub>
+    <strong>Sakshi</strong> · <code>@Sakshi82</code> ·
+    <a href="https://www.linkedin.com/in/sakshi2028/">LinkedIn (in/sakshi2028)</a> ·
+    <a href="https://github.com/Sakshi82">GitHub</a> ·
+    Amritsar / LPU, Punjab, India
+  </sub>
+  <br/>
+  <sub><em>Turning data into clarity, one model &amp; dashboard at a time.</em></sub>
 </div>

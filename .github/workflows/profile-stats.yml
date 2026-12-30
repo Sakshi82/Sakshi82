@@ -1,0 +1,45 @@
+name: Update Self-Hosted GitHub Stats
+
+on:
+  schedule:
+    - cron: "5 4 * * *" # daily at 04:05 UTC (09:35 IST)
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/profile-stats.yml"
+      - ".github/scripts/update_profile_svgs.mjs"
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Refresh stats and 3D towers
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: node .github/scripts/update_profile_svgs.mjs --main-dir . --output-dir /tmp/sakshi-out
+
+      - name: Commit & Push updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-stats.svg assets/github-stats-light.svg profile-3d-contrib/
+          if git diff --cached --quiet; then
+            echo "No changes to stats SVGs."
+          else
+            git commit -m "chore: update self-hosted stats and 3d towers"
+            git push
+          fi
