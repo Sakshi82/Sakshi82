@@ -10,7 +10,11 @@
 
 <div align="center">
   <a href="https://github.com/Sakshi82">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=2DD4BF&center=true&vCenter=true&width=760&height=34&lines=Turning+raw+data+into+measurable+decisions+%26+visual+stories.;Data+Science+%7C+Linear+Regression+%C2%B7+Power+BI+%C2%B7+Power+Query.;AQI+Analysis%3A+3%2C255+CPCB+records+%C2%B7+R%C2%B2+%3D+0.847+%C2%B7+RMSE+%3D+14.4.;B.Tech+CSE+at+LPU+%7C+DSA+Bootcamp+O+Grade+(90%25%2B).;Oracle+Certified+Foundations+Associate+%7C+Amritsar%2C+Punjab." alt="Typing SVG" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=2DD4BF&center=true&vCenter=true&width=760&height=34&lines=Turning+raw+data+into+measurable+decisions+%26+visual+stories.;Data+Science+%7C+Linear+Regression+%C2%B7+Power+BI+%C2%B7+Power+Query.;AQI+Analysis%3A+3%2C255+CPCB+records+%C2%B7+R%C2%B2+%3D+0.847+%C2%B7+RMSE+%3D+14.4.;B.Tech+CSE+at+LPU+%7C+DSA+Bootcamp+O+Grade+(90%25%2B).;Oracle+Certified+Foundations+Associate+%7C+Amritsar%2C+Punjab." />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=0F766E&center=true&vCenter=true&width=760&height=34&lines=Turning+raw+data+into+measurable+decisions+%26+visual+stories.;Data+Science+%7C+Linear+Regression+%C2%B7+Power+BI+%C2%B7+Power+Query.;AQI+Analysis%3A+3%2C255+CPCB+records+%C2%B7+R%C2%B2+%3D+0.847+%C2%B7+RMSE+%3D+14.4.;B.Tech+CSE+at+LPU+%7C+DSA+Bootcamp+O+Grade+(90%25%2B).;Oracle+Certified+Foundations+Associate+%7C+Amritsar%2C+Punjab." />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=2DD4BF&center=true&vCenter=true&width=760&height=34&lines=Turning+raw+data+into+measurable+decisions+%26+visual+stories.;Data+Science+%7C+Linear+Regression+%C2%B7+Power+BI+%C2%B7+Power+Query.;AQI+Analysis%3A+3%2C255+CPCB+records+%C2%B7+R%C2%B2+%3D+0.847+%C2%B7+RMSE+%3D+14.4.;B.Tech+CSE+at+LPU+%7C+DSA+Bootcamp+O+Grade+(90%25%2B).;Oracle+Certified+Foundations+Associate+%7C+Amritsar%2C+Punjab." alt="Typing SVG" />
+    </picture>
   </a>
 
   <p align="center">
@@ -27,7 +31,7 @@
 
 ### `01` — 3D Contribution Towers
 
-> *Midnight Observatory isometric calendar updated daily — height reflects real coding intensity.*
+> *Midnight Observatory (dark) &amp; Glacier Lab (light) isometric calendar updated daily — height reflects real coding intensity.*
 
 <div align="center">
   <picture>
@@ -70,7 +74,11 @@
 ### `03` — Activity Pulse &amp; Commit Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sakshi82&bg_color=0b1120&color=94a3b8&line=2dd4bf&point=7dd3fc&area=true&area_color=2dd4bf&hide_border=true" alt="Sakshi82 Activity Graph" width="98%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Sakshi82&bg_color=0b1120&color=94a3b8&line=2dd4bf&point=7dd3fc&area=true&area_color=2dd4bf&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Sakshi82&bg_color=f8fafc&color=475569&line=0f766e&point=0369a1&area=true&area_color=99f6e4&hide_border=true" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sakshi82&bg_color=0b1120&color=94a3b8&line=2dd4bf&point=7dd3fc&area=true&area_color=2dd4bf&hide_border=true" alt="Sakshi82 Activity Graph" width="98%" />
+  </picture>
   <br/><br/>
   <img src="./metrics.activity.svg" alt="Activity Pulse Metrics" width="98%" />
 </div>
@@ -135,7 +143,11 @@
     <img src="./assets/github-stats.svg" alt="Sakshi82 Analytics Telemetry" width="96%" />
   </picture>
   <br/><br/>
-  <img src="https://streak-stats.demolab.com/?user=Sakshi82&hide_border=true&background=0B1120&ring=2DD4BF&fire=7DD3FC&currStreakLabel=2DD4BF&sideLabels=94A3B8&currStreakNum=F1F5F9&sideNums=F1F5F9&dates=64748B" alt="GitHub Streak" width="66%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Sakshi82&hide_border=true&background=0B1120&ring=2DD4BF&fire=7DD3FC&currStreakLabel=2DD4BF&sideLabels=94A3B8&currStreakNum=F1F5F9&sideNums=F1F5F9&dates=64748B" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Sakshi82&hide_border=true&background=F8FAFC&ring=0F766E&fire=0369A1&currStreakLabel=0F766E&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" />
+    <img src="https://streak-stats.demolab.com/?user=Sakshi82&hide_border=true&background=0B1120&ring=2DD4BF&fire=7DD3FC&currStreakLabel=2DD4BF&sideLabels=94A3B8&currStreakNum=F1F5F9&sideNums=F1F5F9&dates=64748B" alt="GitHub Streak" width="66%" />
+  </picture>
 </div>
 
 <p align="center">

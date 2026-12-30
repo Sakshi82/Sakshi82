@@ -278,7 +278,7 @@ function render3dSvg(cal, theme) {
   <text x="52" y="602" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.8" fill="${weak}">ACTIVE DAYS</text>
   <text x="52" y="626" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="600" fill="${fg}">${activeDays} / ${days.length}</text>
   <text x="230" y="602" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.8" fill="${weak}">PEAK DAY</text>
-  <text x="230" y="626" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="600" fill="${fg}">${maxCount} commits</text>
+  <text x="230" y="626" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="600" fill="${fg}">${maxCount} ${maxCount === 1 ? "commit" : "commits"}</text>
   <text x="430" y="602" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.8" fill="${weak}">LONGEST STREAK</text>
   <text x="430" y="626" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="600" fill="${fg}">${longestStreak} ${longestStreak === 1 ? "day" : "days"}</text>
   <text x="640" y="602" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.8" fill="${weak}">CURRENT STREAK</text>
@@ -286,7 +286,7 @@ function render3dSvg(cal, theme) {
   <text x="1044" y="611" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="${weak}">LESS</text>
   ${legendItems.join("")}
   <text x="1186" y="611" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="${weak}">MORE</text>
-  <text x="1228" y="632" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="${weak}">Midnight Observatory · daily auto-update</text>
+  <text x="1228" y="632" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="${weak}">${dark ? "Midnight Observatory" : "Glacier Lab"} · daily auto-update</text>
 </svg>
 `;
 }
