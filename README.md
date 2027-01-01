@@ -35,7 +35,7 @@
 
 ### `01` — Daily Progress &amp; Momentum
 
-> *Auto-synced daily in IST from real GitHub contributions and [`java-Leetcode-journey`](https://github.com/Sakshi82/java-Leetcode-journey) — no fake commits, no external secrets required.*
+> *A living snapshot of daily coding momentum, problem-solving streaks, and [`java-Leetcode-journey`](https://github.com/Sakshi82/java-Leetcode-journey) — updated automatically every day.*
 
 <div align="center">
   <picture>
@@ -70,7 +70,7 @@
 | `2026-12-27` | Sun | `░░░░░░░░░░` | Rest / Study |
 | `2026-12-26` | Sat | `░░░░░░░░░░` | Rest / Study |
 
-| Date | Repository | Latest Real Commit |
+| Date | Repository | Recent Milestone |
 | :--- | :--- | :--- |
 | `2026-12-22` | [`java-Leetcode`](https://github.com/Sakshi82/java-Leetcode-journey) | [Add learner solution for LeetCode 26](https://github.com/Sakshi82/java-Leetcode-journey/commit/3bd956513cd52da9bc15e296f890e6b76132e151) |
 | `2026-12-22` | [`java-Leetcode`](https://github.com/Sakshi82/java-Leetcode-journey) | [Add learner solution for LeetCode 1385](https://github.com/Sakshi82/java-Leetcode-journey/commit/db89d2ace8392708e7883791bd2873a94b91c59a) |
@@ -79,7 +79,7 @@
 | `2026-11-17` | [`Space-BI`](https://github.com/Sakshi82/Global-Space-Exploration-Dashboard-) | [Add Power BI space exploration report](https://github.com/Sakshi82/Global-Space-Exploration-Dashboard-/commit/b57dd2a7efe952631bd62beead683a8f3a3dcd7d) |
 | `2026-11-17` | [`Space-BI`](https://github.com/Sakshi82/Global-Space-Exploration-Dashboard-) | [Add space exploration video and dataset](https://github.com/Sakshi82/Global-Space-Exploration-Dashboard-/commit/579021156f86aba144fb1d7ae59185e5881c2505) |
 
-<sub><em>Auto-updated daily via GitHub Actions (<code>profile-stats.yml</code>) · bot SVG commits excluded from the engineering log.</em></sub>
+<sub><em>Updated daily in IST · highlighting recent project milestones and problem-solving progress.</em></sub>
 </details>
 
 <!-- DAILY_PROGRESS:END -->
