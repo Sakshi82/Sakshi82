@@ -26,20 +26,30 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Refresh stats and 3D towers
+      - name: Refresh stats, daily progress, DSA tracker, and activity feed
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
-        run: node .github/scripts/update_profile_svgs.mjs --main-dir . --output-dir /tmp/sakshi-out
+        run: node .github/scripts/update_profile_svgs.mjs --main-dir . --skip-3d --skip-pacman
 
-      - name: Commit & Push updated SVGs
+      - name: Commit & Push updated SVGs and daily progress block
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/github-stats.svg assets/github-stats-light.svg profile-3d-contrib/
+          git add \
+            assets/github-stats.svg \
+            assets/github-stats-light.svg \
+            assets/daily-progress-dark.svg \
+            assets/daily-progress-light.svg \
+            assets/dsa-tracker-dark.svg \
+            assets/dsa-tracker-light.svg \
+            assets/activity-pulse-dark.svg \
+            assets/activity-pulse-light.svg \
+            metrics.activity.svg \
+            README.md
           if git diff --cached --quiet; then
-            echo "No changes to stats SVGs."
+            echo "No changes to stats or daily progress."
           else
-            git commit -m "chore: update self-hosted stats and 3d towers"
+            git commit -m "chore: update daily progress, stats, and activity feed"
             git push
           fi
