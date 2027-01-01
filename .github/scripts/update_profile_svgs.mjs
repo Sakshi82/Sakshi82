@@ -640,7 +640,7 @@ function renderActivityPulseSvg(commits, todayIst, theme) {
   <line x1="122" y1="88" x2="122" y2="${spineBottom}" stroke="${t.divider}" stroke-width="1.3"/>
   ${rows}
   <line x1="34" y1="283" x2="926" y2="283" stroke="${t.divider}" stroke-width="0.7"/>
-  <text x="480" y="300" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.2" letter-spacing="0.9" fill="${t.dim}">Live feed across public project &amp; DSA repositories · automated bot SVG refreshes filtered out</text>
+  <text x="480" y="300" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.2" letter-spacing="0.9" fill="${t.dim}">Live engineering &amp; DSA timeline across public repositories · updated daily</text>
 </svg>
 `;
 }
@@ -971,7 +971,7 @@ function updateReadmeMarkers(cal, dsa, recentCommits, todayIst) {
 
     if (logRows) {
       blockLines.push(
-        "| Date | Repository | Latest Real Commit |",
+        "| Date | Repository | Recent Milestone |",
         "| :--- | :--- | :--- |",
         logRows,
         ""
@@ -979,7 +979,7 @@ function updateReadmeMarkers(cal, dsa, recentCommits, todayIst) {
     }
 
     blockLines.push(
-      `<sub><em>Auto-updated daily via GitHub Actions (<code>profile-stats.yml</code>) · bot SVG commits excluded from the engineering log.</em></sub>`,
+      `<sub><em>Updated daily in IST · highlighting recent project milestones and problem-solving progress.</em></sub>`,
       "</details>",
       "",
       progressEnd

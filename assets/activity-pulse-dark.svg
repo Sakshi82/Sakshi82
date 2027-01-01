@@ -52,5 +52,5 @@
         <text x="274" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" fill="#cbd5e1">Add space exploration video and dataset</text>
       </g>
   <line x1="34" y1="283" x2="926" y2="283" stroke="#1e293b" stroke-width="0.7"/>
-  <text x="480" y="300" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.2" letter-spacing="0.9" fill="#64748b">Live feed across public project &amp; DSA repositories · automated bot SVG refreshes filtered out</text>
+  <text x="480" y="300" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.2" letter-spacing="0.9" fill="#64748b">Live engineering &amp; DSA timeline across public repositories · updated daily</text>
 </svg>
