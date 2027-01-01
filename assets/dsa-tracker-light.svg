@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 278" width="960" height="278" role="img" aria-label="DSA and LeetCode Progress Tracker for Sakshi82">
+  <defs>
+    <linearGradient id="dsa-rule-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f766e" stop-opacity="0.9"/><stop offset="1" stop-color="#0369a1" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="dsa-bar-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="278" rx="12" fill="#f8fafc"/>
+  <rect x="8" y="8" width="944" height="262" rx="8" fill="none" stroke="#0f766e" stroke-width="0.9" stroke-opacity="0.42"/>
+  <g stroke="#0f766e" stroke-width="1.4" fill="none" opacity="0.85">
+    <path d="M 8 24 L 8 8 L 24 8"/><path d="M 936 8 L 952 8 L 952 24"/>
+    <path d="M 952 254 L 952 270 L 936 270"/><path d="M 24 270 L 8 270 L 8 254"/>
+  </g>
+  <text x="36" y="42" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#0f766e">DSA &amp; LeetCode Tracker</text>
+  <text x="924" y="41" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.8" fill="#475569">@SAKSHI82/JAVA-LEETCODE-JOURNEY</text>
+  <line x1="34" y1="56" x2="926" y2="56" stroke="url(#dsa-rule-light)" stroke-width="0.9"/>
+  <text x="36" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.7" fill="#475569">JAVA SOLUTIONS</text>
+  <text x="36" y="140" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="600" fill="#0f172a">53</text>
+  <text x="114" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#475569">solved</text>
+  <rect x="36" y="158" width="264" height="10" rx="5" fill="#e2e8f0"/>
+  <rect x="36" y="158" width="186.6" height="10" rx="5" fill="url(#dsa-bar-light)"/>
+  <text x="36" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" fill="#334155">53 / 75 toward next milestone (71%)</text>
+  <rect x="36" y="198" width="126" height="44" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
+  <text x="48" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" letter-spacing="1.4" fill="#64748b">LAST 30 DAYS</text>
+  <text x="48" y="234" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="600" fill="#0f172a">16 logged</text>
+  <rect x="174" y="198" width="126" height="44" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
+  <text x="186" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" letter-spacing="1.4" fill="#64748b">LATEST ENTRY</text>
+  <text x="186" y="234" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="600" fill="#0f172a">Dec 23</text>
+  <line x1="324" y1="74" x2="324" y2="244" stroke="#cbd5e1" stroke-width="0.9"/>
+  <text x="348" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.7" fill="#475569">RECENTLY SOLVED PROBLEMS</text>
+  <text x="926" y="84" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#0f766e">ACCEPTED · JAVA</text>
+  <g>
+      <text x="348" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" fill="#64748b">Dec 23</text>
+      <text x="404" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="700" fill="#0f766e">#1385</text>
+      <text x="450" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.1" fill="#0f172a">Find the Distance Value Between Two Arrays</text>
+      <text x="926" y="110" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#475569">nested loops and absolute d…</text>
+      <line x1="348" y1="121" x2="926" y2="121" stroke="#cbd5e1" stroke-width="0.7" stroke-opacity="0.75"/>
+    </g><g>
+      <text x="348" y="141" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" fill="#64748b">Dec 22</text>
+      <text x="404" y="141" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="700" fill="#0f766e">#26</text>
+      <text x="450" y="141" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.1" fill="#0f172a">Remove Duplicates from Sorted Array</text>
+      <text x="926" y="141" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#475569">two pointers and in-place u…</text>
+      <line x1="348" y1="152" x2="926" y2="152" stroke="#cbd5e1" stroke-width="0.7" stroke-opacity="0.75"/>
+    </g><g>
+      <text x="348" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" fill="#64748b">Dec 13</text>
+      <text x="404" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="700" fill="#0f766e">#2367</text>
+      <text x="450" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.1" fill="#0f172a">Number of Arithmetic Triplets</text>
+      <text x="926" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#475569">three nested loops and equa…</text>
+      <line x1="348" y1="183" x2="926" y2="183" stroke="#cbd5e1" stroke-width="0.7" stroke-opacity="0.75"/>
+    </g><g>
+      <text x="348" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" fill="#64748b">Dec 13</text>
+      <text x="404" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="700" fill="#0f766e">#1684</text>
+      <text x="450" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.1" fill="#0f172a">Count the Number of Consistent Strings</text>
+      <text x="926" y="203" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#475569">boolean array, nested loops…</text>
+      <line x1="348" y1="214" x2="926" y2="214" stroke="#cbd5e1" stroke-width="0.7" stroke-opacity="0.75"/>
+    </g><g>
+      <text x="348" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" fill="#64748b">Dec 12</text>
+      <text x="404" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="700" fill="#0f766e">#1832</text>
+      <text x="450" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.1" fill="#0f172a">Check if the Sentence Is Pangram</text>
+      <text x="926" y="234" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#475569">boolean array and alphabet…</text>
+      
+    </g>
+  <text x="924" y="261" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#64748b">Synced from PROGRESS.md &amp; solutions/ · 2027-01-01</text>
+</svg>

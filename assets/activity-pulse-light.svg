@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 318" width="960" height="318" role="img" aria-label="Activity Pulse Live Feed for Sakshi82">
+  <defs>
+    <linearGradient id="ap-rule-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f766e" stop-opacity="0.9"/><stop offset="1" stop-color="#0369a1" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="318" rx="12" fill="#f8fafc"/>
+  <rect x="8" y="8" width="944" height="302" rx="8" fill="none" stroke="#0f766e" stroke-width="0.9" stroke-opacity="0.42"/>
+  <g stroke="#0f766e" stroke-width="1.4" fill="none" opacity="0.85">
+    <path d="M 8 24 L 8 8 L 24 8"/><path d="M 936 8 L 952 8 L 952 24"/>
+    <path d="M 952 294 L 952 310 L 936 310"/><path d="M 24 310 L 8 310 L 8 294"/>
+  </g>
+  <text x="36" y="42" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#0f766e">Activity Pulse · Live Feed</text>
+  <text x="924" y="41" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.8" fill="#475569">@SAKSHI82 · IST · UPDATED 2027-01-01</text>
+  <line x1="34" y1="56" x2="926" y2="56" stroke="url(#ap-rule-light)" stroke-width="0.9"/>
+  <line x1="122" y1="88" x2="122" y2="266" stroke="#cbd5e1" stroke-width="1.3"/>
+  <g>
+        <text x="104" y="98" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#0f766e">Dec 22</text>
+        <circle cx="122" cy="94" r="4.5" fill="#0f766e" stroke="#f8fafc" stroke-width="1.4"/>
+        <rect x="140" y="84" width="118" height="19" rx="5" fill="#ffffff" stroke="#0f766e" stroke-opacity="0.55" stroke-width="0.8"/>
+        <text x="199.0" y="97" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#0f766e">java-Leetcode</text>
+        <text x="274" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" fill="#0f172a">Add learner solution for LeetCode 26</text>
+      </g><g>
+        <text x="104" y="132" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#475569">Dec 22</text>
+        <circle cx="122" cy="128" r="4.5" fill="#0f766e" stroke="#f8fafc" stroke-width="1.4"/>
+        <rect x="140" y="118" width="118" height="19" rx="5" fill="#ffffff" stroke="#0f766e" stroke-opacity="0.55" stroke-width="0.8"/>
+        <text x="199.0" y="131" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#0f766e">java-Leetcode</text>
+        <text x="274" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" fill="#334155">Add learner solution for LeetCode 1385</text>
+      </g><g>
+        <text x="104" y="166" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#475569">Nov 24</text>
+        <circle cx="122" cy="162" r="4.5" fill="#7c3aed" stroke="#f8fafc" stroke-width="1.4"/>
+        <rect x="140" y="152" width="118" height="19" rx="5" fill="#ffffff" stroke="#7c3aed" stroke-opacity="0.55" stroke-width="0.8"/>
+        <text x="199.0" y="165" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#7c3aed">Secure-Auth-OS</text>
+        <text x="274" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" fill="#334155">Publish secure authentication module</text>
+      </g><g>
+        <text x="104" y="200" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#475569">Nov 17</text>
+        <circle cx="122" cy="196" r="4.5" fill="#7c3aed" stroke="#f8fafc" stroke-width="1.4"/>
+        <rect x="140" y="186" width="118" height="19" rx="5" fill="#ffffff" stroke="#7c3aed" stroke-opacity="0.55" stroke-width="0.8"/>
+        <text x="199.0" y="199" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#7c3aed">SCMS-Route</text>
+        <text x="274" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" fill="#334155">Add SCMS project and report</text>
+      </g><g>
+        <text x="104" y="234" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#475569">Nov 17</text>
+        <circle cx="122" cy="230" r="4.5" fill="#ca8a04" stroke="#f8fafc" stroke-width="1.4"/>
+        <rect x="140" y="220" width="118" height="19" rx="5" fill="#ffffff" stroke="#ca8a04" stroke-opacity="0.55" stroke-width="0.8"/>
+        <text x="199.0" y="233" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#ca8a04">Space-BI</text>
+        <text x="274" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" fill="#334155">Add Power BI space exploration report</text>
+      </g><g>
+        <text x="104" y="268" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#475569">Nov 17</text>
+        <circle cx="122" cy="264" r="4.5" fill="#ca8a04" stroke="#f8fafc" stroke-width="1.4"/>
+        <rect x="140" y="254" width="118" height="19" rx="5" fill="#ffffff" stroke="#ca8a04" stroke-opacity="0.55" stroke-width="0.8"/>
+        <text x="199.0" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#ca8a04">Space-BI</text>
+        <text x="274" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" fill="#334155">Add space exploration video and dataset</text>
+      </g>
+  <line x1="34" y1="283" x2="926" y2="283" stroke="#cbd5e1" stroke-width="0.7"/>
+  <text x="480" y="300" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.2" letter-spacing="0.9" fill="#64748b">Live feed across public project &amp; DSA repositories · automated bot SVG refreshes filtered out</text>
+</svg>
